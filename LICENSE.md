@@ -4,7 +4,7 @@ The prose, course text, slide layouts, class outlines, diagrams, HTML, CSS, and 
 ------------------------
 
 # Attribution 3.0 Unported (CC BY 3.0)
-This is a [human-readable summary](http://creativecommons.org/licenses/by/3.0/deed.en_US) of the [Legal Code (the full license)](http://creativecommons.org/licenses/by/3.0/legalcode).
+This is a [human-readable summary](https://creativecommons.org/licenses/by/3.0/deed.en_US) of the [Legal Code (the full license)](https://creativecommons.org/licenses/by/3.0/legalcode).
 
 
 ## You are free:
@@ -33,7 +33,7 @@ Notice — For any reuse or distribution, you must make clear to others the lice
 
 # Attribution 3.0 Unported (CC BY 3.0)
 
-http://creativecommons.org/licenses/by/3.0/legalcode
+https://creativecommons.org/licenses/by/3.0/legalcode
 
 CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS LICENSE DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE INFORMATION PROVIDED, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM ITS USE.
 
@@ -100,4 +100,4 @@ Creative Commons Notice
 Creative Commons is not a party to this License, and makes no warranty whatsoever in connection with the Work. Creative Commons will not be liable to You or any party on any legal theory for any damages whatsoever, including without limitation any general, special, incidental or consequential damages arising in connection to this license. Notwithstanding the foregoing two (2) sentences, if Creative Commons has expressly identified itself as the Licensor hereunder, it shall have all rights and obligations of Licensor.
 Except for the limited purpose of indicating to the public that the Work is licensed under the CCPL, Creative Commons does not authorize the use by either party of the trademark "Creative Commons" or any related trademark or logo of Creative Commons without the prior written consent of Creative Commons. Any permitted use will be in compliance with Creative Commons' then-current trademark usage guidelines, as may be published on its website or otherwise made available upon request from time to time. For the avoidance of doubt, this trademark restriction does not form part of this License.
 
-Creative Commons may be contacted at http://creativecommons.org/.
+Creative Commons may be contacted at https://creativecommons.org/.
